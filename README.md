@@ -67,11 +67,7 @@ Tested on world version `251` (Build 42, December 2026).
 
 ## If it breaks after a game update
 
-You'll see an error and nothing will be changed. Please [open an issue](https://github.com/fojeda2020/pz-revive/issues) with:
-
-- Your game version (shown on the main menu)
-- The full output of the tool
-- If you're comfortable sharing it, a zipped copy of the `players.db`
+This work on my local saves, but no promise it will work in the future. Anyone is free to modify this and fork it, just remember to call your parents (if they don't suck) or say hi to your pets.
 
 ## Disclaimer
 
